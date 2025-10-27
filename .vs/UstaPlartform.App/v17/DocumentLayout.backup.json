@@ -1,0 +1,293 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\source\\repos\\UstaPlartform.App\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F2D7A0CE-D0BC-4F01-A4CB-C0B730B5431A}|UstaPlatform.Infrastructure\\UstaPlatform.Infrastructure.csproj|c:\\users\\hp\\source\\repos\\ustaplartform.app\\ustaplatform.infrastructure\\pricingengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2D7A0CE-D0BC-4F01-A4CB-C0B730B5431A}|UstaPlatform.Infrastructure\\UstaPlatform.Infrastructure.csproj|solutionrelative:ustaplatform.infrastructure\\pricingengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64C6CB75-2B3C-433E-A303-D4FBDAD4FB7C}|UstaPlartform.App\\UstaPlartform.App.csproj|c:\\users\\hp\\source\\repos\\ustaplartform.app\\ustaplartform.app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{64C6CB75-2B3C-433E-A303-D4FBDAD4FB7C}|UstaPlartform.App\\UstaPlartform.App.csproj|solutionrelative:ustaplartform.app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2D7A0CE-D0BC-4F01-A4CB-C0B730B5431A}|UstaPlatform.Infrastructure\\UstaPlatform.Infrastructure.csproj|c:\\users\\hp\\source\\repos\\ustaplartform.app\\ustaplatform.infrastructure\\inmemoryustarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2D7A0CE-D0BC-4F01-A4CB-C0B730B5431A}|UstaPlatform.Infrastructure\\UstaPlatform.Infrastructure.csproj|solutionrelative:ustaplatform.infrastructure\\inmemoryustarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2D7A0CE-D0BC-4F01-A4CB-C0B730B5431A}|UstaPlatform.Infrastructure\\UstaPlatform.Infrastructure.csproj|c:\\users\\hp\\source\\repos\\ustaplartform.app\\ustaplatform.infrastructure\\ipricingengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2D7A0CE-D0BC-4F01-A4CB-C0B730B5431A}|UstaPlatform.Infrastructure\\UstaPlatform.Infrastructure.csproj|solutionrelative:ustaplatform.infrastructure\\ipricingengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FF22D0-0ABB-4CD6-9012-53D515DE3AB2}|UstaPlartform.Pricing\\UstaPlartform.Pricing.csproj|c:\\users\\hp\\source\\repos\\ustaplartform.app\\ustaplartform.pricing\\weekendrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FF22D0-0ABB-4CD6-9012-53D515DE3AB2}|UstaPlartform.Pricing\\UstaPlartform.Pricing.csproj|solutionrelative:ustaplartform.pricing\\weekendrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FF22D0-0ABB-4CD6-9012-53D515DE3AB2}|UstaPlartform.Pricing\\UstaPlartform.Pricing.csproj|c:\\users\\hp\\source\\repos\\ustaplartform.app\\ustaplartform.pricing\\emergencyrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FF22D0-0ABB-4CD6-9012-53D515DE3AB2}|UstaPlartform.Pricing\\UstaPlartform.Pricing.csproj|solutionrelative:ustaplartform.pricing\\emergencyrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FF22D0-0ABB-4CD6-9012-53D515DE3AB2}|UstaPlartform.Pricing\\UstaPlartform.Pricing.csproj|c:\\users\\hp\\source\\repos\\ustaplartform.app\\ustaplartform.pricing\\ipricingrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FF22D0-0ABB-4CD6-9012-53D515DE3AB2}|UstaPlartform.Pricing\\UstaPlartform.Pricing.csproj|solutionrelative:ustaplartform.pricing\\ipricingrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13FF22D0-0ABB-4CD6-9012-53D515DE3AB2}|UstaPlartform.Pricing\\UstaPlartform.Pricing.csproj|c:\\users\\hp\\source\\repos\\ustaplartform.app\\ustaplartform.pricing\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13FF22D0-0ABB-4CD6-9012-53D515DE3AB2}|UstaPlartform.Pricing\\UstaPlartform.Pricing.csproj|solutionrelative:ustaplartform.pricing\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CFCF44B-9E8D-4CEE-896D-3A3BA3CF2585}|UstaPlatform.Domain\\UstaPlatform.Domain.csproj|c:\\users\\hp\\source\\repos\\ustaplartform.app\\ustaplatform.domain\\workorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CFCF44B-9E8D-4CEE-896D-3A3BA3CF2585}|UstaPlatform.Domain\\UstaPlatform.Domain.csproj|solutionrelative:ustaplatform.domain\\workorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0913894A-766E-4A7A-AF99-D9034B94B870}|LoyaltyDiscountRule\\LoyaltyDiscountRule.csproj|c:\\users\\hp\\source\\repos\\ustaplartform.app\\loyaltydiscountrule\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0913894A-766E-4A7A-AF99-D9034B94B870}|LoyaltyDiscountRule\\LoyaltyDiscountRule.csproj|solutionrelative:loyaltydiscountrule\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2D7A0CE-D0BC-4F01-A4CB-C0B730B5431A}|UstaPlatform.Infrastructure\\UstaPlatform.Infrastructure.csproj|c:\\users\\hp\\source\\repos\\ustaplartform.app\\ustaplatform.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2D7A0CE-D0BC-4F01-A4CB-C0B730B5431A}|UstaPlatform.Infrastructure\\UstaPlatform.Infrastructure.csproj|solutionrelative:ustaplatform.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CFCF44B-9E8D-4CEE-896D-3A3BA3CF2585}|UstaPlatform.Domain\\UstaPlatform.Domain.csproj|c:\\users\\hp\\source\\repos\\ustaplartform.app\\ustaplatform.domain\\schedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CFCF44B-9E8D-4CEE-896D-3A3BA3CF2585}|UstaPlatform.Domain\\UstaPlatform.Domain.csproj|solutionrelative:ustaplatform.domain\\schedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CFCF44B-9E8D-4CEE-896D-3A3BA3CF2585}|UstaPlatform.Domain\\UstaPlatform.Domain.csproj|c:\\users\\hp\\source\\repos\\ustaplartform.app\\ustaplatform.domain\\route.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CFCF44B-9E8D-4CEE-896D-3A3BA3CF2585}|UstaPlatform.Domain\\UstaPlatform.Domain.csproj|solutionrelative:ustaplatform.domain\\route.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CFCF44B-9E8D-4CEE-896D-3A3BA3CF2585}|UstaPlatform.Domain\\UstaPlatform.Domain.csproj|c:\\users\\hp\\source\\repos\\ustaplartform.app\\ustaplatform.domain\\talep.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CFCF44B-9E8D-4CEE-896D-3A3BA3CF2585}|UstaPlatform.Domain\\UstaPlatform.Domain.csproj|solutionrelative:ustaplatform.domain\\talep.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CFCF44B-9E8D-4CEE-896D-3A3BA3CF2585}|UstaPlatform.Domain\\UstaPlatform.Domain.csproj|c:\\users\\hp\\source\\repos\\ustaplartform.app\\ustaplatform.domain\\vatandas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CFCF44B-9E8D-4CEE-896D-3A3BA3CF2585}|UstaPlatform.Domain\\UstaPlatform.Domain.csproj|solutionrelative:ustaplatform.domain\\vatandas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CFCF44B-9E8D-4CEE-896D-3A3BA3CF2585}|UstaPlatform.Domain\\UstaPlatform.Domain.csproj|c:\\users\\hp\\source\\repos\\ustaplartform.app\\ustaplatform.domain\\usta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CFCF44B-9E8D-4CEE-896D-3A3BA3CF2585}|UstaPlatform.Domain\\UstaPlatform.Domain.csproj|solutionrelative:ustaplatform.domain\\usta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CFCF44B-9E8D-4CEE-896D-3A3BA3CF2585}|UstaPlatform.Domain\\UstaPlatform.Domain.csproj|c:\\users\\hp\\source\\repos\\ustaplartform.app\\ustaplatform.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CFCF44B-9E8D-4CEE-896D-3A3BA3CF2585}|UstaPlatform.Domain\\UstaPlatform.Domain.csproj|solutionrelative:ustaplatform.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\UstaPlartform.App\\LoyaltyDiscountRule\\Class1.cs",
+              "RelativeDocumentMoniker": "LoyaltyDiscountRule\\Class1.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\UstaPlartform.App\\LoyaltyDiscountRule\\Class1.cs",
+              "RelativeToolTip": "LoyaltyDiscountRule\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:37:26.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "InMemoryUstaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\UstaPlartform.App\\UstaPlatform.Infrastructure\\InMemoryUstaRepository.cs",
+              "RelativeDocumentMoniker": "UstaPlatform.Infrastructure\\InMemoryUstaRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\UstaPlartform.App\\UstaPlatform.Infrastructure\\InMemoryUstaRepository.cs",
+              "RelativeToolTip": "UstaPlatform.Infrastructure\\InMemoryUstaRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:34:25.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PricingEngine.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\UstaPlartform.App\\UstaPlatform.Infrastructure\\PricingEngine.cs",
+              "RelativeDocumentMoniker": "UstaPlatform.Infrastructure\\PricingEngine.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\UstaPlartform.App\\UstaPlatform.Infrastructure\\PricingEngine.cs",
+              "RelativeToolTip": "UstaPlatform.Infrastructure\\PricingEngine.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwDwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:34:12.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IPricingEngine.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\UstaPlartform.App\\UstaPlatform.Infrastructure\\IPricingEngine.cs",
+              "RelativeDocumentMoniker": "UstaPlatform.Infrastructure\\IPricingEngine.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\UstaPlartform.App\\UstaPlatform.Infrastructure\\IPricingEngine.cs",
+              "RelativeToolTip": "UstaPlatform.Infrastructure\\IPricingEngine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:31:56.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\UstaPlartform.App\\UstaPlatform.Infrastructure\\Class1.cs",
+              "RelativeDocumentMoniker": "UstaPlatform.Infrastructure\\Class1.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\UstaPlartform.App\\UstaPlatform.Infrastructure\\Class1.cs",
+              "RelativeToolTip": "UstaPlatform.Infrastructure\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:26:06.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmergencyRule.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\UstaPlartform.App\\UstaPlartform.Pricing\\EmergencyRule.cs",
+              "RelativeDocumentMoniker": "UstaPlartform.Pricing\\EmergencyRule.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\UstaPlartform.App\\UstaPlartform.Pricing\\EmergencyRule.cs",
+              "RelativeToolTip": "UstaPlartform.Pricing\\EmergencyRule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:15:24.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WeekendRule.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\UstaPlartform.App\\UstaPlartform.Pricing\\WeekendRule.cs",
+              "RelativeDocumentMoniker": "UstaPlartform.Pricing\\WeekendRule.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\UstaPlartform.App\\UstaPlartform.Pricing\\WeekendRule.cs",
+              "RelativeToolTip": "UstaPlartform.Pricing\\WeekendRule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:15:10.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IPricingRule.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\UstaPlartform.App\\UstaPlartform.Pricing\\IPricingRule.cs",
+              "RelativeDocumentMoniker": "UstaPlartform.Pricing\\IPricingRule.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\UstaPlartform.App\\UstaPlartform.Pricing\\IPricingRule.cs",
+              "RelativeToolTip": "UstaPlartform.Pricing\\IPricingRule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:14:53.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\UstaPlartform.App\\UstaPlartform.Pricing\\Class1.cs",
+              "RelativeDocumentMoniker": "UstaPlartform.Pricing\\Class1.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\UstaPlartform.App\\UstaPlartform.Pricing\\Class1.cs",
+              "RelativeToolTip": "UstaPlartform.Pricing\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:14:32.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Schedule.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\UstaPlartform.App\\UstaPlatform.Domain\\Schedule.cs",
+              "RelativeDocumentMoniker": "UstaPlatform.Domain\\Schedule.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\UstaPlartform.App\\UstaPlatform.Domain\\Schedule.cs",
+              "RelativeToolTip": "UstaPlatform.Domain\\Schedule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:10:34.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Route.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\UstaPlartform.App\\UstaPlatform.Domain\\Route.cs",
+              "RelativeDocumentMoniker": "UstaPlatform.Domain\\Route.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\UstaPlartform.App\\UstaPlatform.Domain\\Route.cs",
+              "RelativeToolTip": "UstaPlatform.Domain\\Route.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:10:06.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "WorkOrder.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\UstaPlartform.App\\UstaPlatform.Domain\\WorkOrder.cs",
+              "RelativeDocumentMoniker": "UstaPlatform.Domain\\WorkOrder.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\UstaPlartform.App\\UstaPlatform.Domain\\WorkOrder.cs",
+              "RelativeToolTip": "UstaPlatform.Domain\\WorkOrder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:09:51.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Talep.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\UstaPlartform.App\\UstaPlatform.Domain\\Talep.cs",
+              "RelativeDocumentMoniker": "UstaPlatform.Domain\\Talep.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\UstaPlartform.App\\UstaPlatform.Domain\\Talep.cs",
+              "RelativeToolTip": "UstaPlatform.Domain\\Talep.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:09:31.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Vatandas.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\UstaPlartform.App\\UstaPlatform.Domain\\Vatandas.cs",
+              "RelativeDocumentMoniker": "UstaPlatform.Domain\\Vatandas.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\UstaPlartform.App\\UstaPlatform.Domain\\Vatandas.cs",
+              "RelativeToolTip": "UstaPlatform.Domain\\Vatandas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:09:15.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Usta.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\UstaPlartform.App\\UstaPlatform.Domain\\Usta.cs",
+              "RelativeDocumentMoniker": "UstaPlatform.Domain\\Usta.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\UstaPlartform.App\\UstaPlatform.Domain\\Usta.cs",
+              "RelativeToolTip": "UstaPlatform.Domain\\Usta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:08:55.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\UstaPlartform.App\\UstaPlatform.Domain\\Class1.cs",
+              "RelativeDocumentMoniker": "UstaPlatform.Domain\\Class1.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\UstaPlartform.App\\UstaPlatform.Domain\\Class1.cs",
+              "RelativeToolTip": "UstaPlatform.Domain\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:08:24.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\UstaPlartform.App\\UstaPlartform.App\\Program.cs",
+              "RelativeDocumentMoniker": "UstaPlartform.App\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\UstaPlartform.App\\UstaPlartform.App\\Program.cs",
+              "RelativeToolTip": "UstaPlartform.App\\Program.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAiwEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:05:11.574Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

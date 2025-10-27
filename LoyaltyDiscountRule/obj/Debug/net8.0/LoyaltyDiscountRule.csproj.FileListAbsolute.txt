@@ -1,0 +1,17 @@
+C:\Users\HP\source\repos\UstaPlartform.App\LoyaltyDiscountRule\bin\Debug\net8.0\LoyaltyDiscountRule.deps.json
+C:\Users\HP\source\repos\UstaPlartform.App\LoyaltyDiscountRule\bin\Debug\net8.0\LoyaltyDiscountRule.dll
+C:\Users\HP\source\repos\UstaPlartform.App\LoyaltyDiscountRule\bin\Debug\net8.0\LoyaltyDiscountRule.pdb
+C:\Users\HP\source\repos\UstaPlartform.App\LoyaltyDiscountRule\bin\Debug\net8.0\UstaPlartform.Pricing.dll
+C:\Users\HP\source\repos\UstaPlartform.App\LoyaltyDiscountRule\bin\Debug\net8.0\UstaPlatform.Domain.dll
+C:\Users\HP\source\repos\UstaPlartform.App\LoyaltyDiscountRule\bin\Debug\net8.0\UstaPlartform.Pricing.pdb
+C:\Users\HP\source\repos\UstaPlartform.App\LoyaltyDiscountRule\bin\Debug\net8.0\UstaPlatform.Domain.pdb
+C:\Users\HP\source\repos\UstaPlartform.App\LoyaltyDiscountRule\obj\Debug\net8.0\LoyaltyDiscountRule.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\UstaPlartform.App\LoyaltyDiscountRule\obj\Debug\net8.0\LoyaltyDiscountRule.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\UstaPlartform.App\LoyaltyDiscountRule\obj\Debug\net8.0\LoyaltyDiscountRule.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\UstaPlartform.App\LoyaltyDiscountRule\obj\Debug\net8.0\LoyaltyDiscountRule.AssemblyInfo.cs
+C:\Users\HP\source\repos\UstaPlartform.App\LoyaltyDiscountRule\obj\Debug\net8.0\LoyaltyDiscountRule.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\UstaPlartform.App\LoyaltyDiscountRule\obj\Debug\net8.0\LoyaltyD.F478F2CF.Up2Date
+C:\Users\HP\source\repos\UstaPlartform.App\LoyaltyDiscountRule\obj\Debug\net8.0\LoyaltyDiscountRule.dll
+C:\Users\HP\source\repos\UstaPlartform.App\LoyaltyDiscountRule\obj\Debug\net8.0\refint\LoyaltyDiscountRule.dll
+C:\Users\HP\source\repos\UstaPlartform.App\LoyaltyDiscountRule\obj\Debug\net8.0\LoyaltyDiscountRule.pdb
+C:\Users\HP\source\repos\UstaPlartform.App\LoyaltyDiscountRule\obj\Debug\net8.0\ref\LoyaltyDiscountRule.dll

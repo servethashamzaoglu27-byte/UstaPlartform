@@ -1,0 +1,15 @@
+C:\Users\HP\source\repos\UstaPlartform.App\UstaPlartform.Pricing\bin\Debug\net8.0\UstaPlartform.Pricing.deps.json
+C:\Users\HP\source\repos\UstaPlartform.App\UstaPlartform.Pricing\bin\Debug\net8.0\UstaPlartform.Pricing.dll
+C:\Users\HP\source\repos\UstaPlartform.App\UstaPlartform.Pricing\bin\Debug\net8.0\UstaPlartform.Pricing.pdb
+C:\Users\HP\source\repos\UstaPlartform.App\UstaPlartform.Pricing\bin\Debug\net8.0\UstaPlatform.Domain.dll
+C:\Users\HP\source\repos\UstaPlartform.App\UstaPlartform.Pricing\bin\Debug\net8.0\UstaPlatform.Domain.pdb
+C:\Users\HP\source\repos\UstaPlartform.App\UstaPlartform.Pricing\obj\Debug\net8.0\UstaPlartform.Pricing.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\UstaPlartform.App\UstaPlartform.Pricing\obj\Debug\net8.0\UstaPlartform.Pricing.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\UstaPlartform.App\UstaPlartform.Pricing\obj\Debug\net8.0\UstaPlartform.Pricing.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\UstaPlartform.App\UstaPlartform.Pricing\obj\Debug\net8.0\UstaPlartform.Pricing.AssemblyInfo.cs
+C:\Users\HP\source\repos\UstaPlartform.App\UstaPlartform.Pricing\obj\Debug\net8.0\UstaPlartform.Pricing.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\UstaPlartform.App\UstaPlartform.Pricing\obj\Debug\net8.0\UstaPlar.ED070D52.Up2Date
+C:\Users\HP\source\repos\UstaPlartform.App\UstaPlartform.Pricing\obj\Debug\net8.0\UstaPlartform.Pricing.dll
+C:\Users\HP\source\repos\UstaPlartform.App\UstaPlartform.Pricing\obj\Debug\net8.0\refint\UstaPlartform.Pricing.dll
+C:\Users\HP\source\repos\UstaPlartform.App\UstaPlartform.Pricing\obj\Debug\net8.0\UstaPlartform.Pricing.pdb
+C:\Users\HP\source\repos\UstaPlartform.App\UstaPlartform.Pricing\obj\Debug\net8.0\ref\UstaPlartform.Pricing.dll

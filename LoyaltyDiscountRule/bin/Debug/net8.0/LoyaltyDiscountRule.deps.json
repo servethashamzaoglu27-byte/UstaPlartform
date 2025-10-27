@@ -1,0 +1,56 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "LoyaltyDiscountRule/1.0.0": {
+        "dependencies": {
+          "UstaPlartform.Pricing": "1.0.0",
+          "UstaPlatform.Domain": "1.0.0"
+        },
+        "runtime": {
+          "LoyaltyDiscountRule.dll": {}
+        }
+      },
+      "UstaPlartform.Pricing/1.0.0": {
+        "dependencies": {
+          "UstaPlatform.Domain": "1.0.0"
+        },
+        "runtime": {
+          "UstaPlartform.Pricing.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "UstaPlatform.Domain/1.0.0": {
+        "runtime": {
+          "UstaPlatform.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "LoyaltyDiscountRule/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "UstaPlartform.Pricing/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "UstaPlatform.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
